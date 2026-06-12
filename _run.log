@@ -1,0 +1,37 @@
+============================================================
+CropAI Backend API
+============================================================
+→ Skipping SVR (set INCLUDE_SVR=1 to enable). Faster startup.
+→ Loading dataset...
+→ Training regression models...
+  ✓ Linear Regression                R²=0.7597  RMSE=    42,368  (0.6s)
+  ✓ Decision Tree                    R²=0.9823  RMSE=    11,508  (0.5s)
+  ✓ Random Forest                    R²=0.9888  RMSE=     9,143  (10.5s)
+  ✓ Gradient Boosting                R²=0.8718  RMSE=    30,952  (10.5s)
+  ✓ Polynomial Regression (deg=2)    R²=0.7598  RMSE=    42,364  (0.7s)
+  ✓ Polynomial Regression (deg=3)    R²=0.7600  RMSE=    42,345  (2.2s)
+→ Training classification models (binary)...
+  ✓ Random Forest Classifier         acc=0.9890  f1=0.9838  (1.2s)
+  ✓ K-Nearest Neighbors (k=5)        acc=0.9867  f1=0.9805  (4.6s)
+  ✓ Logistic Regression              acc=0.9499  f1=0.9257  (0.6s)
+  ✓ Naive Bayes                      acc=0.8133  f1=0.7641  (0.0s)
+→ Training classification models (3-class)...
+  ✓ Random Forest Classifier         acc=0.9676  f1=0.9676  (1.2s)
+  ✓ K-Nearest Neighbors (k=5)        acc=0.9541  f1=0.9541  (2.2s)
+  ✓ Logistic Regression              acc=0.8387  f1=0.8386  (234.6s)
+  ✓ Naive Bayes                      acc=0.6162  f1=0.5773  (0.1s)
+→ Saving cache to models_cache.joblib...
+============================================================
+
+→ Serving frontend at http://localhost:5000
+→ API base at      http://localhost:5000/api
+
+Press Ctrl+C to stop.
+
+ * Serving Flask app 'backend_api'
+ * Debug mode: off
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.93.20.178:5000
+Press CTRL+C to quit

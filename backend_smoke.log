@@ -1,0 +1,45 @@
+============================================================
+CropAI Backend API
+============================================================
+→ Skipping SVR (set INCLUDE_SVR=1 to enable). Faster startup.
+→ Loading dataset...
+→ Training regression models...
+  ✓ Linear Regression                R²=0.7597  RMSE=    42,368  (0.2s)
+  ✓ Decision Tree                    R²=0.9823  RMSE=    11,508  (0.3s)
+  ✓ Random Forest                    R²=0.9888  RMSE=     9,143  (3.6s)
+  ✓ Gradient Boosting                R²=0.8718  RMSE=    30,952  (10.8s)
+  ✓ Polynomial Regression (deg=2)    R²=0.7598  RMSE=    42,364  (0.2s)
+  ✓ Polynomial Regression (deg=3)    R²=0.7600  RMSE=    42,345  (0.2s)
+→ Training classification models (binary)...
+  ✓ Random Forest Classifier         acc=0.9890  prec=0.9879  rec=0.9797  (0.7s)
+  ✓ K-Nearest Neighbors (k=5)        acc=0.9867  prec=0.9825  rec=0.9784  (5.0s)
+  ✓ Logistic Regression              acc=0.9499  prec=0.9363  rec=0.9154  (0.5s)
+  ✓ Naive Bayes                      acc=0.8133  prec=0.6719  rec=0.8855  (0.1s)
+→ Saving cache to models_cache.joblib...
+============================================================
+
+→ Serving frontend at http://localhost:5000
+→ API base at      http://localhost:5000/api
+
+Press Ctrl+C to stop.
+
+ * Serving Flask app 'backend_api'
+ * Debug mode: off
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.93.20.178:5000
+Press CTRL+C to quit
+127.0.0.1 - - [29/May/2026 19:23:03] "GET /api/stats HTTP/1.1" 200 -
+127.0.0.1 - - [29/May/2026 19:23:04] "GET /api/stats HTTP/1.1" 200 -
+127.0.0.1 - - [29/May/2026 19:23:14] "GET /api/stats HTTP/1.1" 200 -
+127.0.0.1 - - [29/May/2026 19:23:15] "GET /api/options HTTP/1.1" 200 -
+127.0.0.1 - - [29/May/2026 19:23:15] "GET /api/models/regression HTTP/1.1" 200 -
+127.0.0.1 - - [29/May/2026 23:17:07] "POST /api/predict HTTP/1.1" 200 -
+127.0.0.1 - - [29/May/2026 23:17:08] "POST /api/predict HTTP/1.1" 200 -
+127.0.0.1 - - [29/May/2026 23:17:08] "POST /api/classify HTTP/1.1" 200 -
+127.0.0.1 - - [29/May/2026 23:17:09] "GET /api/history?country=Albania&crop=Maize HTTP/1.1" 200 -
+127.0.0.1 - - [29/May/2026 23:17:18] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [29/May/2026 23:17:19] "GET /styles.css HTTP/1.1" 200 -
+127.0.0.1 - - [29/May/2026 23:17:19] "GET /js/predictions.jsx HTTP/1.1" 200 -
+127.0.0.1 - - [29/May/2026 23:17:19] "GET /assets/hero-drone.avif HTTP/1.1" 200 -
