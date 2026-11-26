@@ -21,10 +21,10 @@ from sklearn.metrics import (r2_score, mean_absolute_error, mean_squared_error,
 # ─────────────────────────────────────────────
 # PAGE CONFIGURATION
 # ─────────────────────────────────────────────
-st.set_page_config(page_title="Crop Yield — Decision Support", layout="wide")
+st.set_page_config(page_title="CropSense AI", layout="wide")
 
-st.title("Smart Agriculture — Crop Yield Prediction")
-st.markdown("**Decision Support System using Regression & Classification Models**")
+st.title("CropSense AI")
+st.markdown("**An Explainable, Multi-Source Data Fusion Framework for Crop Yield Prediction,  Climate Risk Assessment and Farm Decision Support**")
 st.markdown("---")
 
 # ─────────────────────────────────────────────
